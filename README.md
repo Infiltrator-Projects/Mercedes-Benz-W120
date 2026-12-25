@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W120 — 180 & 180 D](previewimage.png)
 
+## History
+
+In 1953 the Mercedes-Benz 180 introduced a shape that soon earned the nickname **Ponton**. The headlamps, front wings and running boards of the old 170 series gave way to a body with a continuous line from nose to tail. For the first time on a Mercedes-Benz production passenger car, the body itself carried the structural loads.
+
+The first 180 still used the familiar side-valve petrol engine from the 170 family. The 180 D followed in 1954 with a 40 PS diesel, and successive improvements raised its output to 43 and eventually 48 PS. For a taxi proprietor, the cost of covering a year’s mileage was one of the strongest arguments for the diesel.
+
+In 1957 the petrol 180 gained a modern overhead-camshaft engine. By the time production ended in 1962, the Ponton had also become the basis for a variety of specialist estates, delivery vehicles and ambulances.
+
 ## Installation
 
 1. [Download 900000120.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W120/raw/refs/heads/main/production/900000120.zip).
