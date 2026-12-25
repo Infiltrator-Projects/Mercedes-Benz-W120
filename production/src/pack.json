@@ -24,15 +24,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 126",
         "$MOVEMENT_POWER_KW 38",
@@ -61,8 +61,7 @@
         126.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180_estate": {
@@ -72,15 +71,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 126",
         "$MOVEMENT_POWER_KW 38",
@@ -109,8 +108,7 @@
         126
       ],
       "source": {
-        "main": "ab2e705c243c65aad51de40b",
-        "lod1": "46fffb98ea4d3a789c3e9a5e"
+        "section": "W120"
       }
     },
     "w120_180_pickup_1955": {
@@ -120,15 +118,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.96005 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.96005 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 115",
         "$MOVEMENT_POWER_KW 38",
@@ -156,8 +154,7 @@
         115
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180_ambulance_1955": {
@@ -166,16 +163,16 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
-        "$SIREN_POINT -0.46700 1.87200 0.10700",
-        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.27750",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.27750",
+        "$LIGHT_BLINKER 0.64600 0.92266 2.08050",
+        "$LIGHT_BLINKER -0.64600 0.92266 2.08050",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.24250",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.24250",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.23550",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.23550",
+        "$SIREN_POINT -0.43300 1.89100 0.02700",
+        "$SIREN_POINT 0.43300 1.89100 0.02700",
         "$NAME_STR \"Mercedes-Benz 180 (W120) - Ambulance [38 kW]\"",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 120",
@@ -201,8 +198,7 @@
         120
       ],
       "source": {
-        "main": "2b0d45ba4045f05b6566bb89",
-        "lod1": "f5813d7b12d0aacbda909836"
+        "section": "W120"
       }
     },
     "w120_180_1957": {
@@ -212,15 +208,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 135",
         "$MOVEMENT_POWER_KW 48",
@@ -249,8 +245,7 @@
         135.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180_pickup_1957": {
@@ -260,15 +255,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.96005 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.96005 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 115",
         "$MOVEMENT_POWER_KW 48",
@@ -296,8 +291,7 @@
         115
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180_ambulance_1957": {
@@ -306,16 +300,16 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
-        "$SIREN_POINT -0.46700 1.87200 0.10700",
-        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.27750",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.27750",
+        "$LIGHT_BLINKER 0.64600 0.92266 2.08050",
+        "$LIGHT_BLINKER -0.64600 0.92266 2.08050",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.24250",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.24250",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.23550",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.23550",
+        "$SIREN_POINT -0.43300 1.89100 0.02700",
+        "$SIREN_POINT 0.43300 1.89100 0.02700",
         "$NAME_STR \"Mercedes-Benz 180 (W120) - Ambulance [48 kW]\"",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 120",
@@ -341,8 +335,7 @@
         120
       ],
       "source": {
-        "main": "2b0d45ba4045f05b6566bb89",
-        "lod1": "f5813d7b12d0aacbda909836"
+        "section": "W120"
       }
     },
     "w120_180_1959": {
@@ -352,15 +345,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.93026 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.93026 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 137",
         "$MOVEMENT_POWER_KW 50",
@@ -389,8 +382,7 @@
         137.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180_pickup_1959": {
@@ -400,15 +392,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.95955 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.95955 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 115",
         "$MOVEMENT_POWER_KW 50",
@@ -436,8 +428,7 @@
         115
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180_1961": {
@@ -447,15 +438,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.93026 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.93026 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 137",
         "$MOVEMENT_POWER_KW 50",
@@ -484,8 +475,7 @@
         137.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180_pickup_1961": {
@@ -495,15 +485,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.95955 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.95955 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 115",
         "$MOVEMENT_POWER_KW 50",
@@ -531,8 +521,7 @@
         115
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180d_1954": {
@@ -542,15 +531,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
         "$MOVEMENT_POWER_KW 32",
@@ -579,8 +568,7 @@
         112.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180d_police": {
@@ -590,17 +578,17 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$SIREN_POINT -0.46700 1.62900 0.02200",
-        "$SIREN_POINT 0.46700 1.62900 0.02200",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$SIREN_POINT -0.43300 1.65600 0.02700",
+        "$SIREN_POINT 0.43300 1.65600 0.02700",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 100",
         "$MOVEMENT_POWER_KW 32",
@@ -625,8 +613,7 @@
         100.0
       ],
       "source": {
-        "main": "8725115a4ddcae6b919d00f1",
-        "lod1": "b292cb188ce24e278b16a45b"
+        "section": "W120"
       }
     },
     "w120_180d_estate_1955": {
@@ -636,15 +623,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.93101 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.93101 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
         "$MOVEMENT_POWER_KW 32",
@@ -673,8 +660,7 @@
         112
       ],
       "source": {
-        "main": "ab2e705c243c65aad51de40b",
-        "lod1": "46fffb98ea4d3a789c3e9a5e"
+        "section": "W120"
       }
     },
     "w120_180d_pickup_1955": {
@@ -684,15 +670,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.19250",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.19250",
+        "$LIGHT_BLINKER 0.64600 0.96005 1.99550",
+        "$LIGHT_BLINKER -0.64600 0.96005 1.99550",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.15750",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.15750",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15050",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15050",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.19750",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 105",
         "$MOVEMENT_POWER_KW 32",
@@ -720,8 +706,7 @@
         105
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180d_ambulance_1955": {
@@ -730,16 +715,16 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
-        "$SIREN_POINT -0.46700 1.87200 0.10700",
-        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.27750",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.27750",
+        "$LIGHT_BLINKER 0.64600 0.92266 2.08050",
+        "$LIGHT_BLINKER -0.64600 0.92266 2.08050",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.24250",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.24250",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.23550",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.23550",
+        "$SIREN_POINT -0.43300 1.89100 0.02700",
+        "$SIREN_POINT 0.43300 1.89100 0.02700",
         "$NAME_STR \"Mercedes-Benz 180 D (W120) - Ambulance [32 kW]\"",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
@@ -765,8 +750,7 @@
         112
       ],
       "source": {
-        "main": "2b0d45ba4045f05b6566bb89",
-        "lod1": "f5813d7b12d0aacbda909836"
+        "section": "W120"
       }
     },
     "w120_180d_1959": {
@@ -776,15 +760,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.93026 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.93026 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
         "$MOVEMENT_POWER_KW 32",
@@ -813,8 +797,7 @@
         112.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180d_estate_1959": {
@@ -824,15 +807,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.93026 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.93026 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
         "$MOVEMENT_POWER_KW 32",
@@ -861,8 +844,7 @@
         112
       ],
       "source": {
-        "main": "ab2e705c243c65aad51de40b",
-        "lod1": "46fffb98ea4d3a789c3e9a5e"
+        "section": "W120"
       }
     },
     "w120_180d_pickup_1959": {
@@ -872,15 +854,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.95955 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.95955 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 112",
         "$MOVEMENT_POWER_KW 32",
@@ -908,8 +890,7 @@
         112
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180d_1961": {
@@ -919,15 +900,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.93026 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.93026 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 120",
         "$MOVEMENT_POWER_KW 35",
@@ -956,8 +937,7 @@
         120.0
       ],
       "source": {
-        "main": "c6a6be5636d7328e0c847330",
-        "lod1": "d03312f0d24bb025ad5dcb83"
+        "section": "W120"
       }
     },
     "w120_180d_pickup_1961": {
@@ -967,15 +947,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.20000",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.20000",
+        "$LIGHT_BLINKER 0.64600 0.95955 2.00300",
+        "$LIGHT_BLINKER -0.64600 0.95955 2.00300",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.16500",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.16500",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.15800",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.15800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.20500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 115",
         "$MOVEMENT_POWER_KW 35",
@@ -1003,8 +983,7 @@
         115
       ],
       "source": {
-        "main": "31b1df909c12acc1ab3b79cb",
-        "lod1": "9d606f38f94a319820c92e61"
+        "section": "pickup"
       }
     },
     "w120_180d_ambulance_1961": {
@@ -1013,16 +992,16 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
-        "$SIREN_POINT -0.46700 1.87200 0.10700",
-        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$LIGHT_FORWARD 0.64600 0.73100 2.28500",
+        "$LIGHT_FORWARD -0.64600 0.73100 2.28500",
+        "$LIGHT_BLINKER 0.64600 0.92194 2.08800",
+        "$LIGHT_BLINKER -0.64600 0.92194 2.08800",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.25000",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.25000",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.24300",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.24300",
+        "$SIREN_POINT -0.43300 1.89100 0.02700",
+        "$SIREN_POINT 0.43300 1.89100 0.02700",
         "$NAME_STR \"Mercedes-Benz 180 D (W120) - Ambulance [35 kW]\"",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 120",
@@ -1048,8 +1027,7 @@
         120
       ],
       "source": {
-        "main": "2b0d45ba4045f05b6566bb89",
-        "lod1": "f5813d7b12d0aacbda909836"
+        "section": "W120"
       }
     }
   },

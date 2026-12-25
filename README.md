@@ -14,8 +14,8 @@ In 1957 the petrol 180 gained a modern overhead-camshaft engine. By the time pro
 
 ## Installation
 
-1. [Download 900000120.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W120/raw/refs/heads/main/production/900000120.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000120.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W120/raw/refs/heads/main/production/900000120.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000120/workshopconfig.ini`.
 
 ## Vehicles
