@@ -1,0 +1,1130 @@
+{
+  "id": "900000120",
+  "repo": "Mercedes-Benz-W120",
+  "pack": "W120",
+  "series": 120,
+  "brand": "MB",
+  "mark": "W120",
+  "title": "Mercedes-Benz W120 — 180 & 180 D",
+  "note": "Mercedes-Benz W120 — 180 & 180 D covers 22 configurations with in-game availability spanning 1953–1962. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W120 — 180 & 180 D covers 22 configurations with in-game availability spanning 1953–1962. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "3",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "w120_180_1953": {
+      "name": "Mercedes-Benz 180 (W120) [1953-1957]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) [1953-1957]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 126",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.150",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1953 1957",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 126,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        25.2,
+        52.92,
+        88.2,
+        126.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180_estate": {
+      "name": "Mercedes-Benz 180 (W120) - Estate",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Estate\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 126",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1955 1957",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 126,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        18.86,
+        48.748,
+        84.958,
+        126
+      ],
+      "source": {
+        "main": "ab2e705c243c65aad51de40b",
+        "lod1": "46fffb98ea4d3a789c3e9a5e"
+      }
+    },
+    "w120_180_pickup_1955": {
+      "name": "Mercedes-Benz 180 (W120) - Pickup [1955-1957]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Pickup [1955-1957]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 115",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.200",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1955 1957",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 115,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        17.214,
+        44.492,
+        77.541,
+        115
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180_ambulance_1955": {
+      "name": "Mercedes-Benz 180 (W120) - Ambulance [38 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
+        "$SIREN_POINT -0.46700 1.87200 0.10700",
+        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Ambulance [38 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.390",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1955 1957",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000120/w120_180_1953"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120
+      ],
+      "source": {
+        "main": "2b0d45ba4045f05b6566bb89",
+        "lod1": "f5813d7b12d0aacbda909836"
+      }
+    },
+    "w120_180_1957": {
+      "name": "Mercedes-Benz 180 (W120) [1957-1959]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) [1957-1959]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 135",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 1.165",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 135,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        27.0,
+        56.7,
+        94.5,
+        135.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180_pickup_1957": {
+      "name": "Mercedes-Benz 180 (W120) - Pickup [1957-1959]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Pickup [1957-1959]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 115",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 1.215",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 115,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        17.214,
+        44.492,
+        77.541,
+        115
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180_ambulance_1957": {
+      "name": "Mercedes-Benz 180 (W120) - Ambulance [48 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
+        "$SIREN_POINT -0.46700 1.87200 0.10700",
+        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Ambulance [48 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 48",
+        "$MOVEMENT_EMPTY_WEIGHT 1.405",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000120/w120_180_1957"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120
+      ],
+      "source": {
+        "main": "2b0d45ba4045f05b6566bb89",
+        "lod1": "f5813d7b12d0aacbda909836"
+      }
+    },
+    "w120_180_1959": {
+      "name": "Mercedes-Benz 180 (W120) [1959-1961]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) [1959-1961]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 137",
+        "$MOVEMENT_POWER_KW 50",
+        "$MOVEMENT_EMPTY_WEIGHT 1.170",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1961",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 137,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        27.4,
+        57.54,
+        95.9,
+        137.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180_pickup_1959": {
+      "name": "Mercedes-Benz 180 (W120) - Pickup [1959-1961]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Pickup [1959-1961]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 115",
+        "$MOVEMENT_POWER_KW 50",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1959 1961",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 115,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        17.214,
+        44.492,
+        77.541,
+        115
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180_1961": {
+      "name": "Mercedes-Benz 180 (W120) [1961-1962]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) [1961-1962]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 137",
+        "$MOVEMENT_POWER_KW 50",
+        "$MOVEMENT_EMPTY_WEIGHT 1.170",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1962",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 137,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        27.4,
+        57.54,
+        95.9,
+        137.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180_pickup_1961": {
+      "name": "Mercedes-Benz 180 (W120) - Pickup [1961-1962]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 (W120) - Pickup [1961-1962]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 115",
+        "$MOVEMENT_POWER_KW 50",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1961 1962",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 115,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        17.214,
+        44.492,
+        77.541,
+        115
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180d_1954": {
+      "name": "Mercedes-Benz 180 D (W120) [1954-1959]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) [1954-1959]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.200",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1954 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 112,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        22.4,
+        47.04,
+        78.4,
+        112.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180d_police": {
+      "name": "Mercedes-Benz 180 D (W120) - Police",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Police\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$SIREN_POINT -0.46700 1.62900 0.02200",
+        "$SIREN_POINT 0.46700 1.62900 0.02200",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.24",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1954 1959",
+        "$COUNTRY 39005",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900000120/w120_180d_1954"
+      ],
+      "count": 1,
+      "speed": 100,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        20.0,
+        42.0,
+        70.0,
+        100.0
+      ],
+      "source": {
+        "main": "8725115a4ddcae6b919d00f1",
+        "lod1": "b292cb188ce24e278b16a45b"
+      }
+    },
+    "w120_180d_estate_1955": {
+      "name": "Mercedes-Benz 180 D (W120) - Estate [1955-1959]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Estate [1955-1959]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1955 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 112,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        16.765,
+        43.332,
+        75.518,
+        112
+      ],
+      "source": {
+        "main": "ab2e705c243c65aad51de40b",
+        "lod1": "46fffb98ea4d3a789c3e9a5e"
+      }
+    },
+    "w120_180d_pickup_1955": {
+      "name": "Mercedes-Benz 180 D (W120) - Pickup [1955-1959]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Pickup [1955-1959]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 105",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1955 1959",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 105,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        15.717,
+        40.624,
+        70.798,
+        105
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180d_ambulance_1955": {
+      "name": "Mercedes-Benz 180 D (W120) - Ambulance [32 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
+        "$SIREN_POINT -0.46700 1.87200 0.10700",
+        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Ambulance [32 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.440",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1955 1959",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000120/w120_180d_1954"
+      ],
+      "count": 1,
+      "speed": 112,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        16.765,
+        43.332,
+        75.518,
+        112
+      ],
+      "source": {
+        "main": "2b0d45ba4045f05b6566bb89",
+        "lod1": "f5813d7b12d0aacbda909836"
+      }
+    },
+    "w120_180d_1959": {
+      "name": "Mercedes-Benz 180 D (W120) [1959-1961]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) [1959-1961]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1961",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 112,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        22.4,
+        47.04,
+        78.4,
+        112.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180d_estate_1959": {
+      "name": "Mercedes-Benz 180 D (W120) - Estate [1959-1961]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Estate [1959-1961]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.320",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1959 1961",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 112,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        16.765,
+        43.332,
+        75.518,
+        112
+      ],
+      "source": {
+        "main": "ab2e705c243c65aad51de40b",
+        "lod1": "46fffb98ea4d3a789c3e9a5e"
+      }
+    },
+    "w120_180d_pickup_1959": {
+      "name": "Mercedes-Benz 180 D (W120) - Pickup [1959-1961]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Pickup [1959-1961]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 112",
+        "$MOVEMENT_POWER_KW 32",
+        "$MOVEMENT_EMPTY_WEIGHT 1.270",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1959 1961",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 112,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        16.765,
+        43.332,
+        75.518,
+        112
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180d_1961": {
+      "name": "Mercedes-Benz 180 D (W120) [1961-1962]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) [1961-1962]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 35",
+        "$MOVEMENT_EMPTY_WEIGHT 1.220",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1962",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        24.0,
+        50.4,
+        84.0,
+        120.0
+      ],
+      "source": {
+        "main": "c6a6be5636d7328e0c847330",
+        "lod1": "d03312f0d24bb025ad5dcb83"
+      }
+    },
+    "w120_180d_pickup_1961": {
+      "name": "Mercedes-Benz 180 D (W120) - Pickup [1961-1962]",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Pickup [1961-1962]\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.17400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.17400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.14500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.14500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.16500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.16500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.15500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.15500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.21700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 115",
+        "$MOVEMENT_POWER_KW 35",
+        "$MOVEMENT_EMPTY_WEIGHT 1.270",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1961 1962",
+        "$COUNTRY 39005"
+      ],
+      "count": 6,
+      "speed": 115,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        17.214,
+        44.492,
+        77.541,
+        115
+      ],
+      "source": {
+        "main": "31b1df909c12acc1ab3b79cb",
+        "lod1": "9d606f38f94a319820c92e61"
+      }
+    },
+    "w120_180d_ambulance_1961": {
+      "name": "Mercedes-Benz 180 D (W120) - Ambulance [35 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.25900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.25900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.23000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.23000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.25000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.25000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.24000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.24000",
+        "$SIREN_POINT -0.46700 1.87200 0.10700",
+        "$SIREN_POINT 0.46700 1.87200 0.10700",
+        "$NAME_STR \"Mercedes-Benz 180 D (W120) - Ambulance [35 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 35",
+        "$MOVEMENT_EMPTY_WEIGHT 1.460",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1962",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000120/w120_180d_1961"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120
+      ],
+      "source": {
+        "main": "2b0d45ba4045f05b6566bb89",
+        "lod1": "f5813d7b12d0aacbda909836"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "f1e3be",
+      "service": 2,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
